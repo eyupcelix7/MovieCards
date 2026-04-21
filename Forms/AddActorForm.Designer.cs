@@ -109,6 +109,7 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "AddActorForm";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Oyuncu Ekle";
             ResumeLayout(false);
             PerformLayout();

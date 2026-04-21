@@ -97,6 +97,7 @@
             ClientSize = new Size(773, 450);
             Controls.Add(splitContainer1);
             Name = "MovieCardsForm";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Film Kartları";
             Load += MovieCardsForm_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();

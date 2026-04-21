@@ -145,6 +145,7 @@
             // 
             txtName.Location = new Point(121, 13);
             txtName.Name = "txtName";
+            txtName.ReadOnly = true;
             txtName.Size = new Size(204, 23);
             txtName.TabIndex = 10;
             // 
@@ -152,6 +153,7 @@
             // 
             txtOriginalName.Location = new Point(121, 52);
             txtOriginalName.Name = "txtOriginalName";
+            txtOriginalName.ReadOnly = true;
             txtOriginalName.Size = new Size(204, 23);
             txtOriginalName.TabIndex = 11;
             // 
@@ -159,6 +161,7 @@
             // 
             txtDuration.Location = new Point(121, 90);
             txtDuration.Name = "txtDuration";
+            txtDuration.ReadOnly = true;
             txtDuration.Size = new Size(204, 23);
             txtDuration.TabIndex = 12;
             // 
@@ -166,6 +169,7 @@
             // 
             txtGenre.Location = new Point(121, 130);
             txtGenre.Name = "txtGenre";
+            txtGenre.ReadOnly = true;
             txtGenre.Size = new Size(204, 23);
             txtGenre.TabIndex = 13;
             // 
@@ -173,6 +177,7 @@
             // 
             txtSummary.Location = new Point(121, 167);
             txtSummary.Name = "txtSummary";
+            txtSummary.ReadOnly = true;
             txtSummary.Size = new Size(204, 23);
             txtSummary.TabIndex = 14;
             // 
@@ -180,6 +185,7 @@
             // 
             txtDate.Location = new Point(121, 211);
             txtDate.Name = "txtDate";
+            txtDate.ReadOnly = true;
             txtDate.Size = new Size(204, 23);
             txtDate.TabIndex = 15;
             // 
@@ -187,6 +193,7 @@
             // 
             txtImdb.Location = new Point(121, 248);
             txtImdb.Name = "txtImdb";
+            txtImdb.ReadOnly = true;
             txtImdb.Size = new Size(204, 23);
             txtImdb.TabIndex = 16;
             // 
@@ -236,6 +243,7 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "MovieCardDetailsForm";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Film Kartı";
             Load += MovieCardDetails_Load;
             ResumeLayout(false);

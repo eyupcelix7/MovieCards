@@ -309,6 +309,7 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "AddMovieForm";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Film Ekle";
             Load += AddMovieForm_Load;
             ResumeLayout(false);

@@ -68,6 +68,7 @@
             Controls.Add(txtName);
             Controls.Add(label1);
             Name = "AddDirectorForm";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Yönetmen Ekle";
             ResumeLayout(false);
             PerformLayout();

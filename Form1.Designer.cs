@@ -37,7 +37,7 @@
             // btnMovieCards
             // 
             btnMovieCards.BackColor = Color.DarkBlue;
-            btnMovieCards.Font = new Font("Franklin Gothic Medium", 12F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            btnMovieCards.Font = new Font("Segoe UI", 12F);
             btnMovieCards.ForeColor = Color.White;
             btnMovieCards.Location = new Point(22, 155);
             btnMovieCards.Name = "btnMovieCards";
@@ -50,7 +50,7 @@
             // btnAddMovie
             // 
             btnAddMovie.BackColor = Color.DarkBlue;
-            btnAddMovie.Font = new Font("Franklin Gothic Medium", 12F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            btnAddMovie.Font = new Font("Segoe UI", 12F);
             btnAddMovie.ForeColor = Color.White;
             btnAddMovie.Location = new Point(258, 155);
             btnAddMovie.Name = "btnAddMovie";
@@ -63,7 +63,7 @@
             // btnAddActor
             // 
             btnAddActor.BackColor = Color.DarkBlue;
-            btnAddActor.Font = new Font("Franklin Gothic Medium", 12F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            btnAddActor.Font = new Font("Segoe UI", 12F);
             btnAddActor.ForeColor = Color.White;
             btnAddActor.Location = new Point(485, 155);
             btnAddActor.Name = "btnAddActor";
@@ -76,7 +76,7 @@
             // btnAddDirector
             // 
             btnAddDirector.BackColor = Color.DarkBlue;
-            btnAddDirector.Font = new Font("Franklin Gothic Medium", 12F, FontStyle.Regular, GraphicsUnit.Point, 162);
+            btnAddDirector.Font = new Font("Segoe UI", 12F);
             btnAddDirector.ForeColor = Color.White;
             btnAddDirector.Location = new Point(727, 155);
             btnAddDirector.Name = "btnAddDirector";
@@ -96,6 +96,7 @@
             Controls.Add(btnAddMovie);
             Controls.Add(btnMovieCards);
             Name = "x";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Film Tanıtım Kartları";
             Load += Form1_Load;
             ResumeLayout(false);
